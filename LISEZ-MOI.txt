@@ -1,0 +1,29 @@
+FIDOMEK — Refonte premium
+=========================
+
+Contenu :
+- index.html
+- a-propos.html
+- expertise.html
+- services.html
+- contact.html
+- style.css
+- script.js
+- images/ (logo, favicon et hero)
+
+Installation :
+1. Faites une copie de sauvegarde de votre dossier actuel.
+2. Extrayez cette archive.
+3. Remplacez les anciens fichiers HTML, style.css et script.js par ceux de cette archive.
+4. Gardez le dossier images fourni avec cette version.
+5. Ouvrez index.html dans votre navigateur et testez les cinq pages.
+6. Après mise en ligne, actualisez avec Ctrl + F5.
+
+À savoir :
+- Le design est responsive (ordinateur, tablette et mobile).
+- Les animations d'apparition au défilement sont intégrées et respectent la préférence système de réduction des mouvements.
+- La carte Google Maps utilise l'intégration déjà présente dans votre site.
+- Le formulaire de contact est connecté à Formspree (endpoint : https://formspree.io/f/xzegpdbv) et transmet les demandes sans ouvrir la messagerie du visiteur.
+- Les messages sont destinés à l’adresse de réception configurée dans votre compte Formspree. Vérifiez que fedomek1@gmail.com est bien l’adresse confirmée dans les paramètres du formulaire.
+- Le formulaire utilise JavaScript (fetch/AJAX) et affiche un message de confirmation ou d’erreur. Le site doit être consulté via un hébergement web/HTTPS pour effectuer les tests de soumission.
+- Les polices Playfair Display et DM Sans sont chargées depuis Google Fonts ; une connexion Internet est nécessaire pour les récupérer.
